@@ -6,11 +6,11 @@
 // Datasheets: https://senseair.com/product/s8/
 
 //         ___________________
-//   G+   |   _____           |  DVCC_out
-//   G0   |  |     |          |  UART_RxD
-//   OC   |  |____/           |  UART_TxD
-//   1KHz |                   |  UART_R/T
-//        |___________________|  bCAL_in/CAL
+//   G+  -|   _____           |- DVCC_out
+//   G0  -|  |     |          |- UART_RxD
+//   OC  -|  |____/           |- UART_TxD
+//   1KHz-|                   |- UART_R/T
+//        |___________________|- bCAL_in/CAL
 
 // Connections: S8 -- Uno
 // G+ -- +5V
