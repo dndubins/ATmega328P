@@ -1,4 +1,4 @@
-// Sensair S8 CO2 Sensor Sketch
+// SenseAir S8 CO2 Sensor Sketch
 // This sketch reads the CO2 in ppm from the SenseAir S8 004-0053 Sensor
 // Author: Claude.AI Sonnet 5.5 Medium
 // Date: 02-Dec-26
